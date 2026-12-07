@@ -57,6 +57,9 @@ secret in the example file — values are always empty.
 
 ## Development
 
+Tests need pytest (`pip install pytest`); `python -m unittest` finds
+0 tests because the suite is plain test functions, not unittest.TestCase classes.
+
 ```bash
 python -m pytest          # 22 tests
 ```
